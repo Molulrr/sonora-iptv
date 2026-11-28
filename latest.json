@@ -1,10 +1,10 @@
 {
-  "version": "1.2.0+1",
-  "notes": "Kleine Korrektur für 1.2.0: Die Navigation oben zeigt jetzt nur Symbole und klappt beim Darüberfahren sanft auf. Studio-Seiten haben Reihen wie die Serien-Seite (Top 10, Neuerscheinungen, Bestbewertet, Genres). Live-Sport hat eine eigene Liga-Spalte, im schmalen Fenster ein Auswahlfeld. Der kleine Player ist wie der große aufgebaut und hat bei Zeitversatz eine Zeitleiste mit 'Zurück zu Live'.",
-  "pub_date": "2026-11-28T13:16:40.972Z",
+  "version": "1.2.0+2",
+  "notes": "Kleine Korrektur für 1.2.0: Behebt, dass Sonora nach dem letzten Update nicht mehr startete. Außerdem: Navigation oben nur mit Symbolen, die beim Darüberfahren aufklappt; Studio-Seiten mit Reihen wie die Serien-Seite; eigene Liga-Spalte bei Live-Sport; kleiner Player wie der große, mit 'Zurück zu Live' bei Zeitversatz.",
+  "pub_date": "2026-11-28T13:27:39.133Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSbktWdmwvQXFidzFVTjkxWG1EOFdwbmZLR0YwWjZWQVRZQlM5RkhabHBWT3pDWElyL3J0d0RiMWlRUWpSeXJkZzMxNUFSWDljcTU0ZFViNkR5aUo1ck10YjdBQ1g4K0FRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1ODcxODAwCWZpbGU6U29ub3JhIElQVFZfMS4yLjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuMi4wKzEKVUxCY0ZWT1V4RzVBS3RXd2tlZld2UXh6enN0cjRYMXE5dmQ3NnNWenJFY2xtcG9DSUNZd3lLME5qQXhIRFJ3OFlkRzF5ZHhmWDkyR0hPRzVTWkxKQmc9PQo=",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSbktWdmwvQXFid3dBVXV5Sm0yMDFzaVo0ektraVRZT0xSelRQNnNtUXU1M2hnTVNtT2hyU1M2UHRNamg3TXRiSk9DQ2czZ3hEc3d5dzlJV0EyVVcyTGxSSHMrVVNpZFE0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1ODcyNDU5CWZpbGU6U29ub3JhIElQVFZfMS4yLjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuMi4wKzIKVDFwdVBlaW85OGRIQXhack5NNUEvMC9QaE9idS80Q3NBR3BCbXE0VW5PQzhHUTQveTBINmFtbTBUS2VkVFhpM244dENhOGhXOGJuczZHSFhQODZkQWc9PQo=",
       "url": "https://github.com/Molulrr/sonora-iptv/releases/download/v1.2.0/Sonora.IPTV_1.2.0_x64-setup.exe"
     }
   }
