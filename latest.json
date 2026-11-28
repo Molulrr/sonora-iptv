@@ -1,10 +1,10 @@
 {
-  "version": "1.2.0",
-  "notes": "Neu in 1.2.0: Studios (Netflix, Disney+, Prime Video, Apple TV+, HBO Max, Paramount+, Hulu, Peacock, Crunchyroll, Starz, AMC+) mit eigener Seite, Filme/Serien und Genres. Filme und Serien erscheinen nur noch einmal statt einmal pro Sprache, die Sprache wählst du auf der Info-Seite. Aufgeräumte Weiterschauen-Karten, ruhigere Animationen, Lautstärke im kleinen Live-TV-Bild, Bedienung ohne Maus (Bewertungen, Knöpfe immer sichtbar). Schlanker und schneller: weniger Arbeitsspeicher im Leerlauf, kein doppelter Bilder-Cache, Startseite und Live-TV laden deutlich schneller.",
-  "pub_date": "2026-11-15T01:28:18.590Z",
+  "version": "1.2.0+1",
+  "notes": "Kleine Korrektur für 1.2.0: Die Navigation oben zeigt jetzt nur Symbole und klappt beim Darüberfahren sanft auf. Studio-Seiten haben Reihen wie die Serien-Seite (Top 10, Neuerscheinungen, Bestbewertet, Genres). Live-Sport hat eine eigene Liga-Spalte, im schmalen Fenster ein Auswahlfeld. Der kleine Player ist wie der große aufgebaut und hat bei Zeitversatz eine Zeitleiste mit 'Zurück zu Live'.",
+  "pub_date": "2026-11-28T13:16:40.972Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSbktWdmwvQXFid3hhc2xhcy95Q3Q4UUZzamE2Q1haVXVxb3YzVjUrc2FOZi9qWEZ1dkVmb3pSWldYdFlidCtCK2Y2NE1TdXVQS1NhUlZyWXlaUDYyQy9oV3drTWtSVlFrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk0NzA2MDk4CWZpbGU6U29ub3JhIElQVFZfMS4yLjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuMi4wCndLNVB3SCtoYkNvQVYwQ3dVb0diaFArNm1OdDZiNEFWazRja0N1OUxBeVdsUEsyOGNycTZKd01VYjBZTkN6RWhXbHlMTDNqbDFYak83L3lHbzVGc0F3PT0K",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSbktWdmwvQXFidzFVTjkxWG1EOFdwbmZLR0YwWjZWQVRZQlM5RkhabHBWT3pDWElyL3J0d0RiMWlRUWpSeXJkZzMxNUFSWDljcTU0ZFViNkR5aUo1ck10YjdBQ1g4K0FRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1ODcxODAwCWZpbGU6U29ub3JhIElQVFZfMS4yLjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuMi4wKzEKVUxCY0ZWT1V4RzVBS3RXd2tlZld2UXh6enN0cjRYMXE5dmQ3NnNWenJFY2xtcG9DSUNZd3lLME5qQXhIRFJ3OFlkRzF5ZHhmWDkyR0hPRzVTWkxKQmc9PQo=",
       "url": "https://github.com/Molulrr/sonora-iptv/releases/download/v1.2.0/Sonora.IPTV_1.2.0_x64-setup.exe"
     }
   }
