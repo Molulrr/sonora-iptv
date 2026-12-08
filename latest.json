@@ -1,11 +1,11 @@
 {
-  "version": "1.2.0+2",
-  "notes": "Kleine Korrektur für 1.2.0: Behebt, dass Sonora nach dem letzten Update nicht mehr startete. Außerdem: Navigation oben nur mit Symbolen, die beim Darüberfahren aufklappt; Studio-Seiten mit Reihen wie die Serien-Seite; eigene Liga-Spalte bei Live-Sport; kleiner Player wie der große, mit 'Zurück zu Live' bei Zeitversatz.",
-  "pub_date": "2026-11-28T13:27:39.133Z",
+  "version": "1.3.0",
+  "notes": "Neu gestaltete Sportseite, einheitliche Player-Menüs, alte Sportspiele werden nicht mehr angezeigt. Live-TV-Zurückspulen entfällt.",
+  "pub_date": "2026-12-08T20:41:25.149Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSbktWdmwvQXFid3dBVXV5Sm0yMDFzaVo0ektraVRZT0xSelRQNnNtUXU1M2hnTVNtT2hyU1M2UHRNamg3TXRiSk9DQ2czZ3hEc3d5dzlJV0EyVVcyTGxSSHMrVVNpZFE0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1ODcyNDU5CWZpbGU6U29ub3JhIElQVFZfMS4yLjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuMi4wKzIKVDFwdVBlaW85OGRIQXhack5NNUEvMC9QaE9idS80Q3NBR3BCbXE0VW5PQzhHUTQveTBINmFtbTBUS2VkVFhpM244dENhOGhXOGJuczZHSFhQODZkQWc9PQo=",
-      "url": "https://github.com/Molulrr/sonora-iptv/releases/download/v1.2.0/Sonora.IPTV_1.2.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSbktWdmwvQXFidzJJbWFaUGhjRDdhbXV2WUVhRkNOaXFDTDVnVFg1OE5qVkdxWGxJdTNTQTJqZEZuOWNvOUtRdU9tZWdua01ObUhkQW4vd0lxNGtzV2lmOEJ6ZCtUeVFNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzYyNDg0CWZpbGU6U29ub3JhIElQVFZfMS4zLjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuMy4wCmtjSEJlOVZCMmRHYXJ3alh3N1YzYWxieFNxSXEyL2VTV3RnUG1CL2l0cTQ1Wk1LdlJvem8vTktHRWJqM2V6dXRHcitlREVtdmp5dFJSYVFZNUxnWkF3PT0K",
+      "url": "https://github.com/Molulrr/sonora-iptv/releases/download/v1.3.0/Sonora.IPTV_1.3.0_x64-setup.exe"
     }
   }
 }
