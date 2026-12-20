@@ -1,11 +1,11 @@
 {
-  "version": "1.4.0",
-  "notes": "Neuer Mini-Player, Glas-Hintergrund, Studio-Seite im Stil von Filme/Serien und ein neuer Installer im App-Design.",
-  "pub_date": "2026-12-12T12:51:07.105Z",
+  "version": "1.4.1",
+  "notes": "Einheitliches Player-Design, Sprachversionen zusammengefasst, Qualitätsfilter als Auswahlfeld, neues Live-Badge und einheitliche Rundung für alle Buttons und Karten.",
+  "pub_date": "2026-12-20T12:07:45.795Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSbktWdmwvQXFidzRaTHpnbWpWbnNrdmdXbCszelkxNlR0MldDKzNsYzRBS1U3THY5YWhKcTVSMmJHSzhnRE9heis1bW8rdE9CZjhLK3BlMFRuL2JrOUh1SU1sb3U5YVFZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDc5ODY2CWZpbGU6U29ub3JhIElQVFZfMS40LjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuNC4wClE2V240cGU3bU5IbUNMUCtmN2llKzk5TnpvaDJiZTVLSUZnZ2J6K0ZkazQvMExFNzE2cnZwVVROZ01tOGZUZ2ZKT2gvZWJLMzRSclpTeUFkVVdrakNRPT0K",
-      "url": "https://github.com/Molulrr/sonora-iptv/releases/download/v1.4.0/Sonora.IPTV_1.4.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSbktWdmwvQXFidzJFWUROL3NLRUFhNVhhZ0dEckJwTSt1ZFEvMGtZZFJ2aDhJZDdlTE01Zk55NEhNTVZoWEl3RzF6TW4xMEhtaUQ1QTY1Vkw5aS8wek45QWIyZ3QzaVE0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NzY4NDY1CWZpbGU6U29ub3JhIElQVFZfMS40LjFfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuNC4xCnBjUlFNaHBCNEd5QVluN2RyTVpFMUNzaDEyc1dXSW9aSG9aVnl3SWF4RmF4b2pGRHMvakZKOU8rMFo2T1ZYOXRiby9OL3hhamNKbFZoMmhkZTZwQUFBPT0K",
+      "url": "https://github.com/Molulrr/sonora-iptv/releases/download/v1.4.1/Sonora.IPTV_1.4.1_x64-setup.exe"
     }
   }
 }
